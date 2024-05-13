@@ -1,0 +1,1 @@
+Hier hou ik alles bij over wat ik heb gemaakt en geleerd met de online javascript lessen die we van school hebben meegekregen
