@@ -21,3 +21,5 @@ const language = "JavaScript";
 //hier pakt hij de ena laatste karakter van de string javascript 'P'
 language[ language.length - 2 ];
 ```
+
+in plaats van `language[]` kan je ook `language.at(getal)` doen. Met dit kan je ook negatieve getallen doen (start hij vanuit de andere kant van de string).
