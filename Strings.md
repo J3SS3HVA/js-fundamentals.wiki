@@ -54,3 +54,22 @@ console.log(shoutMyName("Charley")); // "CHARLEY"
 console.log(shoutMyName("alex")); // "ALEX"
 
 ```
+
+# 3de opdracht
+
+Zelfde als de 2de opdracht maar dan omzetten in kleine letters
+
+mijn verwerking
+
+```javascript
+/**
+ * @param {string} name
+ */
+function lowerName(name) {
+return name.toLowerCase()
+}
+
+// Sample usage - do not modify
+console.log(lowerName("Sam")); // "sam"
+console.log(lowerName("ALEX")); // "alex"
+```
