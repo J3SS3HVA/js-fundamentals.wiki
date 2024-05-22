@@ -34,3 +34,23 @@ console.log(getCharCount("Alex 123")); // 8
 console.log(getCharCount("Charley is here")); // 15
 
 ```
+
+## 2de opdracht.
+
+in de 2de opdracht doe ik eigelijk hetzelfde maar dan haal ik de strings op en zet het over in een upper case
+
+mijn verwerking
+```javascript
+/**
+ * @param {string} name
+ */
+function shoutMyName(name) {
+return name.toUpperCase()
+}
+
+// Sample usage - do not modify
+console.log(shoutMyName("Sam")); // "SAM"
+console.log(shoutMyName("Charley")); // "CHARLEY"
+console.log(shoutMyName("alex")); // "ALEX"
+
+```
