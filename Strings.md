@@ -10,3 +10,27 @@ Hier leer ik wat string zijn (hoe je ze maakt en wat ze zijn en waarvoor je ze g
 
 * console.log() is voor debugging dus het is niet hetzelfde als return.
 
+## 1ste opdracht
+
+ik moest ervoor zorgen dat ik de lenght terug krijg van alle strings die onderaan de code zaten in een console.log
+
+mijn verwerking 
+
+met return.str.length pak ik alles wat in het str event zit en word het weergeven met het aantal characters het heeft
+
+```javascript
+/**
+ * @param {string} str
+ */
+
+function getCharCount(str) {
+console.log(str.length)
+return str.length;
+}
+
+// Sample usage - do not modify
+console.log(getCharCount("Sam")); // 3
+console.log(getCharCount("Alex 123")); // 8
+console.log(getCharCount("Charley is here")); // 15
+
+```
